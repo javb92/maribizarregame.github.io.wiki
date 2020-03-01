@@ -1,6 +1,6 @@
 [![](https://i.imgur.com/QuKfXon.jpg)](https://i.imgur.com/QuKfXon.jpg)
 # Mari´s Bizarre Adventure.
-- **Developer**: Javier Bonilla Mite
+- **Developer**: Javier Bonilla Mite // javb92
 - **Genre(s)**: Adventure, 3D, Modern,Third-Person, Modern , cinematic Interactive
 - **# of players**: 1, No Online Multiplayer
 - **RATED**: E (sometimes certain bad words come from Mari ,)
